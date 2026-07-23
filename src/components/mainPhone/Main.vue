@@ -6,7 +6,7 @@ const props = defineProps<{
   cameraId: number;
 }>()
 
-// https://infocar.dgt.es/etraffic/data/camaras/***.jpg
+// https://etraffic.dgt.es/camarasEtraffic/***.jpg
 const cameraUrl: Ref<string> = ref("Loading");
 // Get camera from name (to get the id)
 const camera: Ref<Camera> = ref({} as Camera);
